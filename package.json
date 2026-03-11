@@ -1,0 +1,13 @@
+{
+  "name": "searxng-openclaw",
+  "version": "1.0.0",
+  "description": "Private web search plugin for OpenClaw using local SearXNG instance",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": ["openclaw", "searxng", "search", "privacy"],
+  "author": "",
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/searxng-openclaw#readme"
+}
